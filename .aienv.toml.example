@@ -1,0 +1,30 @@
+# ================================
+# .aienv.toml
+# AI Environment Configuration
+# github.com/ali/aienv
+# ================================
+
+[aienv]
+mode = "demo"          # options: "demo" | "production"
+version = "1.0.0"
+
+[agent]
+name = "my-agent"      # name your AI agent
+origin = true          # flags all requests as coming from AI
+scope = "health-check" # options: "health-check" | "read-only" | "read-write"
+
+[keys]
+stripe = "sk_test_your_demo_key_here"
+openai = "sk-demo-your_key_here"
+custom = "demo_your_key_here"
+
+[production]
+env_path = ".env"      # path to your real .env file
+# real keys never live here
+# when mode = "production" aienv loads from env_path automatically
+
+# ================================
+# SAFE TO SHARE — demo keys only
+# NEVER commit your real .env file
+# Add .env to your .gitignore
+# ================================

@@ -1,0 +1,11 @@
+# Real environment keys — NEVER commit this
+.env
+
+# Actual aienv config — share only the example
+.aienv.toml
+
+# Node modules — too large to commit
+node_modules/
+
+# OS files
+.DS_Store

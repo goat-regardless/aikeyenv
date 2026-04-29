@@ -1,0 +1,23 @@
+{
+  "name": "aikeyenv",
+  "version": "1.0.0",
+  "description": "AI Environment Manager — secure API key handling for AI agents with demo/production switching",
+  "main": "index.js",
+  "scripts": {
+    "test": "node test.js"
+  },
+  "keywords": [
+    "ai",
+    "environment",
+    "api-keys",
+    "security",
+    "dotenv",
+    "ai-agent"
+  ],
+  "author": "Ali",
+  "license": "ISC",
+  "dependencies": {
+    "@iarna/toml": "^2.2.5",
+    "dotenv": "^16.0.0"
+  }
+}
